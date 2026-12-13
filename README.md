@@ -2,6 +2,10 @@
 
 The honest calorie and protein tracker, designed for women and girls.
 
+![Logging a typed meal, the daily dashboard, and the body and activity screen](docs/screenshots/screens.png)
+
+Shown with sample data in the web preview.
+
 ## Run it
 
 ```powershell
