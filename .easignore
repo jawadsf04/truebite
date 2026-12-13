@@ -1,0 +1,31 @@
+# Files left out of EAS cloud builds. Same as .gitignore, except .env is uploaded:
+# it only holds public values (Supabase URL, publishable key, USDA key) that are bundled into the app anyway.
+# Never put a secret key in .env.
+
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.DS_Store
+*.pem
+
+.env*.local
+*.tsbuildinfo
+example
+
+/ios
+/android
